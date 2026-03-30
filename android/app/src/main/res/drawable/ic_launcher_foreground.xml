@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Left ear -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,28 L32,18 L44,24 Z" />
+
+    <!-- Right ear -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,28 L76,18 L64,24 Z" />
+
+    <!-- Head / face oval -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54 m-22,0 a22,20 0 1,1 44,0 a22,20 0 1,1 -44,0" />
+
+    <!-- Left eye white -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#3C3C3C"
+        android:strokeWidth="1.5"
+        android:pathData="M40,48 m-9,0 a9,9 0 1,1 18,0 a9,9 0 1,1 -18,0" />
+
+    <!-- Right eye white -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#3C3C3C"
+        android:strokeWidth="1.5"
+        android:pathData="M68,48 m-9,0 a9,9 0 1,1 18,0 a9,9 0 1,1 -18,0" />
+
+    <!-- Left pupil -->
+    <path
+        android:fillColor="#3C3C3C"
+        android:pathData="M42,48 m-4,0 a4,4 0 1,1 8,0 a4,4 0 1,1 -8,0" />
+
+    <!-- Right pupil -->
+    <path
+        android:fillColor="#3C3C3C"
+        android:pathData="M70,48 m-4,0 a4,4 0 1,1 8,0 a4,4 0 1,1 -8,0" />
+
+    <!-- Beak (orange downward triangle) -->
+    <path
+        android:fillColor="#FF9600"
+        android:pathData="M50,59 L54,67 L58,59 Z" />
+</vector>

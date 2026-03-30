@@ -1,0 +1,652 @@
+{
+  "course_title": "Basic Spanish",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "order": 1,
+      "title": "Greetings",
+      "exercises": [
+        {
+          "id": "ex_1_1",
+          "type": "translate",
+          "phrase": "Hola",
+          "options": ["Hello", "Goodbye", "Thank you", "Sorry"],
+          "correct_option_index": 0
+        },
+        {
+          "id": "ex_1_2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "Buenos",
+          "sentenceAfter": ", ¿cómo estás?",
+          "correctAnswer": "días",
+          "wordChoices": ["noches", "días", "tardes", "lunas"]
+        },
+        {
+          "id": "ex_1_3",
+          "type": "chat_complete",
+          "prompt": "Complete the chat",
+          "speakerName": "María",
+          "speakerMessage": "¡Hola! ¿Cómo estás?",
+          "correctResponse": "Estoy bien, gracias.",
+          "responseOptions": ["Estoy bien, gracias.", "Me llamo María.", "Hace sol hoy."]
+        },
+        {
+          "id": "ex_1_4",
+          "type": "translate",
+          "phrase": "Adiós",
+          "options": ["Hello", "Please", "Goodbye", "Sorry"],
+          "correct_option_index": 2
+        },
+        {
+          "id": "ex_1_5",
+          "type": "read_aloud",
+          "prompt": "Read this out loud:",
+          "text_to_read": "Buenos días, ¿cómo estás?",
+          "locale": "es-ES"
+        }
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "order": 2,
+      "title": "Fruits & Food",
+      "exercises": [
+        {
+          "id": "ex_2_1",
+          "type": "translate",
+          "phrase": "La manzana",
+          "options": ["Banana", "Apple", "Orange", "Grape"],
+          "correct_option_index": 1
+        },
+        {
+          "id": "ex_2_2",
+          "type": "chat_complete",
+          "prompt": "Complete the chat",
+          "speakerName": "Carlos",
+          "speakerMessage": "¿Quieres fruta?",
+          "correctResponse": "Sí, quiero una manzana por favor.",
+          "responseOptions": ["Sí, quiero una manzana por favor.", "No, quiero dormir.", "El cielo es azul."]
+        },
+        {
+          "id": "ex_2_3",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "Yo bebo",
+          "sentenceAfter": "todas las mañanas.",
+          "correctAnswer": "leche",
+          "wordChoices": ["leche", "piedra", "silla", "zapato"]
+        },
+        {
+          "id": "ex_2_4",
+          "type": "translate",
+          "phrase": "El pan",
+          "options": ["Rice", "Bread", "Meat", "Soup"],
+          "correct_option_index": 1
+        }
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "order": 3,
+      "title": "Numbers",
+      "exercises": [
+        {
+          "id": "ex_3_1",
+          "type": "translate",
+          "phrase": "Uno",
+          "options": ["Two", "One", "Three", "Four"],
+          "correct_option_index": 1
+        },
+        {
+          "id": "ex_3_2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "Hay",
+          "sentenceAfter": "dedos en una mano.",
+          "correctAnswer": "cinco",
+          "wordChoices": ["tres", "cinco", "diez", "siete"]
+        },
+        {
+          "id": "ex_3_3",
+          "type": "translate",
+          "phrase": "Diez",
+          "options": ["Eight", "Nine", "Ten", "Eleven"],
+          "correct_option_index": 2
+        },
+        {
+          "id": "ex_3_4",
+          "type": "chat_complete",
+          "prompt": "Complete the chat",
+          "speakerName": "Profesor",
+          "speakerMessage": "¿Cuántos días hay en una semana?",
+          "correctResponse": "Hay siete días en una semana.",
+          "responseOptions": ["Hay siete días en una semana.", "Me gusta comer pizza.", "El libro está en la mesa."]
+        },
+        {
+          "id": "ex_3_5",
+          "type": "read_aloud",
+          "prompt": "Read this out loud:",
+          "text_to_read": "Uno, dos, tres, cuatro, cinco",
+          "locale": "es-ES"
+        }
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "order": 4,
+      "title": "Colors",
+      "exercises": [
+        {
+          "id": "ex_4_1",
+          "type": "translate",
+          "phrase": "Rojo",
+          "options": ["Blue", "Green", "Red", "Yellow"],
+          "correct_option_index": 2
+        },
+        {
+          "id": "ex_4_2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "El cielo es de color",
+          "sentenceAfter": ".",
+          "correctAnswer": "azul",
+          "wordChoices": ["azul", "rojo", "verde", "negro"]
+        },
+        {
+          "id": "ex_4_3",
+          "type": "chat_complete",
+          "prompt": "Complete the chat",
+          "speakerName": "Anita",
+          "speakerMessage": "¿De qué color es un plátano?",
+          "correctResponse": "Un plátano es amarillo.",
+          "responseOptions": ["Un plátano es amarillo.", "Un plátano es muy alto.", "Me gusta correr rápido."]
+        },
+        {
+          "id": "ex_4_4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "La hierba es de color",
+          "sentenceAfter": ".",
+          "correctAnswer": "verde",
+          "wordChoices": ["verde", "rosa", "naranja", "blanco"]
+        }
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "order": 5,
+      "title": "Family",
+      "exercises": [
+        {
+          "id": "ex_5_1",
+          "type": "translate",
+          "phrase": "La madre",
+          "options": ["Father", "Mother", "Sister", "Grandmother"],
+          "correct_option_index": 1
+        },
+        {
+          "id": "ex_5_2",
+          "type": "chat_complete",
+          "prompt": "Complete the chat",
+          "speakerName": "Pablo",
+          "speakerMessage": "¿Quién cocina en tu casa?",
+          "correctResponse": "Mi madre cocina la comida.",
+          "responseOptions": ["Mi madre cocina la comida.", "Voy a la escuela en autobús.", "El tiempo está bonito hoy."]
+        },
+        {
+          "id": "ex_5_3",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "Mi",
+          "sentenceAfter": "va a la oficina todos los días.",
+          "correctAnswer": "padre",
+          "wordChoices": ["padre", "mesa", "ventana", "gato"]
+        },
+        {
+          "id": "ex_5_4",
+          "type": "translate",
+          "phrase": "La abuela",
+          "options": ["Aunt", "Mother", "Grandmother", "Sister"],
+          "correct_option_index": 2
+        },
+        {
+          "id": "ex_5_5",
+          "type": "read_aloud",
+          "prompt": "Read this out loud:",
+          "text_to_read": "Mi familia es muy grande",
+          "locale": "es-ES"
+        }
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "order": 6,
+      "title": "Animals",
+      "exercises": [
+        {
+          "id": "ex_6_1",
+          "type": "translate",
+          "phrase": "El gato",
+          "options": ["Dog", "Cat", "Bird", "Fish"],
+          "correct_option_index": 1
+        },
+        {
+          "id": "ex_6_2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "Un",
+          "sentenceAfter": "dice miau.",
+          "correctAnswer": "gato",
+          "wordChoices": ["perro", "gato", "pájaro", "pez"]
+        },
+        {
+          "id": "ex_6_3",
+          "type": "chat_complete",
+          "prompt": "Complete the chat",
+          "speakerName": "Lucía",
+          "speakerMessage": "¿Tienes mascotas?",
+          "correctResponse": "Sí, tengo un perro en casa.",
+          "responseOptions": ["Sí, tengo un perro en casa.", "Desayuno a las 8.", "El sol sale por el este."]
+        },
+        {
+          "id": "ex_6_4",
+          "type": "translate",
+          "phrase": "El pez",
+          "options": ["Bird", "Fish", "Mouse", "Hen"],
+          "correct_option_index": 1
+        }
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "order": 7,
+      "title": "Daily Routine",
+      "exercises": [
+        {
+          "id": "ex_7_1",
+          "type": "translate",
+          "phrase": "Me despierto",
+          "options": ["I wake up", "I sleep", "I eat", "I run"],
+          "correct_option_index": 0
+        },
+        {
+          "id": "ex_7_2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "Me cepillo los",
+          "sentenceAfter": "cada mañana.",
+          "correctAnswer": "dientes",
+          "wordChoices": ["dientes", "zapatos", "libros", "ojos"]
+        },
+        {
+          "id": "ex_7_3",
+          "type": "chat_complete",
+          "prompt": "Complete the chat",
+          "speakerName": "Mamá",
+          "speakerMessage": "¿A qué hora vas a la escuela?",
+          "correctResponse": "Voy a la escuela a las ocho.",
+          "responseOptions": ["Voy a la escuela a las ocho.", "Mi color favorito es el rojo.", "El gato está durmiendo."]
+        },
+        {
+          "id": "ex_7_4",
+          "type": "translate",
+          "phrase": "Yo como comida",
+          "options": ["I drink water", "I cook food", "I eat food", "I wash dishes"],
+          "correct_option_index": 2
+        },
+        {
+          "id": "ex_7_5",
+          "type": "read_aloud",
+          "prompt": "Read this out loud:",
+          "text_to_read": "Me despierto a las siete de la mañana",
+          "locale": "es-ES"
+        }
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "order": 8,
+      "title": "Weather",
+      "exercises": [
+        {
+          "id": "ex_8_1",
+          "type": "chat_complete",
+          "prompt": "Complete the chat",
+          "speakerName": "Diego",
+          "speakerMessage": "¿Qué tiempo hace hoy?",
+          "correctResponse": "Hoy hace sol y calor.",
+          "responseOptions": ["Hoy hace sol y calor.", "Me gusta leer libros.", "Mi hermano es alto."]
+        },
+        {
+          "id": "ex_8_2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "Lleva un paraguas, está",
+          "sentenceAfter": "afuera.",
+          "correctAnswer": "lloviendo",
+          "wordChoices": ["lloviendo", "durmiendo", "corriendo", "cantando"]
+        },
+        {
+          "id": "ex_8_3",
+          "type": "translate",
+          "phrase": "Hace frío",
+          "options": ["It is hot", "It is sunny", "It is windy", "It is cold"],
+          "correct_option_index": 3
+        },
+        {
+          "id": "ex_8_4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "En verano, hace mucho",
+          "sentenceAfter": ".",
+          "correctAnswer": "calor",
+          "wordChoices": ["frío", "calor", "oscuro", "viento"]
+        }
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "order": 9,
+      "title": "Clothing",
+      "exercises": [
+        {
+          "id": "ex_9_1",
+          "type": "translate",
+          "phrase": "La camisa",
+          "options": ["Pants", "Shirt", "Dress", "Skirt"],
+          "correct_option_index": 1
+        },
+        {
+          "id": "ex_9_2",
+          "type": "chat_complete",
+          "prompt": "Complete the chat",
+          "speakerName": "Vendedor",
+          "speakerMessage": "¿Qué talla de camisa necesita?",
+          "correctResponse": "Necesito una talla mediana, por favor.",
+          "responseOptions": ["Necesito una talla mediana, por favor.", "Comí arroz para el almuerzo.", "El parque es muy grande."]
+        },
+        {
+          "id": "ex_9_3",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "Llevo",
+          "sentenceAfter": "en los pies.",
+          "correctAnswer": "zapatos",
+          "wordChoices": ["sombrero", "zapatos", "guantes", "cinturón"]
+        },
+        {
+          "id": "ex_9_4",
+          "type": "translate",
+          "phrase": "El sombrero",
+          "options": ["Hat", "Scarf", "Gloves", "Belt"],
+          "correct_option_index": 0
+        },
+        {
+          "id": "ex_9_5",
+          "type": "read_aloud",
+          "prompt": "Read this out loud:",
+          "text_to_read": "Necesito comprar zapatos nuevos",
+          "locale": "es-ES"
+        }
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "order": 10,
+      "title": "Directions",
+      "exercises": [
+        {
+          "id": "ex_10_1",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "Gira a la",
+          "sentenceAfter": "en el semáforo.",
+          "correctAnswer": "izquierda",
+          "wordChoices": ["izquierda", "arriba", "abajo", "dentro"]
+        },
+        {
+          "id": "ex_10_2",
+          "type": "chat_complete",
+          "prompt": "Complete the chat",
+          "speakerName": "Turista",
+          "speakerMessage": "Disculpe, ¿dónde está el hospital?",
+          "correctResponse": "Siga recto y luego gire a la derecha.",
+          "responseOptions": ["Siga recto y luego gire a la derecha.", "Me gusta mucho el helado.", "Mi escuela tiene un patio grande."]
+        },
+        {
+          "id": "ex_10_3",
+          "type": "translate",
+          "phrase": "¿Dónde está el banco?",
+          "options": ["Where is the bank?", "Where is the shop?", "Where is the hotel?", "Where is the park?"],
+          "correct_option_index": 0
+        },
+        {
+          "id": "ex_10_4",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "La escuela está",
+          "sentenceAfter": "del parque.",
+          "correctAnswer": "cerca",
+          "wordChoices": ["cerca", "comer", "volar", "lejos"]
+        }
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "order": 11,
+      "title": "At the Restaurant",
+      "exercises": [
+        {
+          "id": "ex_11_1",
+          "type": "translate",
+          "phrase": "La cuenta, por favor",
+          "options": ["The menu, please", "The check, please", "The water, please", "The table, please"],
+          "correct_option_index": 1
+        },
+        {
+          "id": "ex_11_2",
+          "type": "chat_complete",
+          "prompt": "Complete the chat",
+          "speakerName": "Camarero",
+          "speakerMessage": "¿Qué desea pedir?",
+          "correctResponse": "Quiero una ensalada y agua, por favor.",
+          "responseOptions": ["Quiero una ensalada y agua, por favor.", "Voy al cine mañana.", "Tengo dos hermanos."]
+        },
+        {
+          "id": "ex_11_3",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "Me gustaría una",
+          "sentenceAfter": "de café.",
+          "correctAnswer": "taza",
+          "wordChoices": ["taza", "cama", "puerta", "ventana"]
+        },
+        {
+          "id": "ex_11_4",
+          "type": "translate",
+          "phrase": "Tengo hambre",
+          "options": ["I am thirsty", "I am tired", "I am hungry", "I am happy"],
+          "correct_option_index": 2
+        },
+        {
+          "id": "ex_11_5",
+          "type": "read_aloud",
+          "prompt": "Read this out loud:",
+          "text_to_read": "Quiero una mesa para dos personas",
+          "locale": "es-ES"
+        }
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "order": 12,
+      "title": "Time & Days",
+      "exercises": [
+        {
+          "id": "ex_12_1",
+          "type": "translate",
+          "phrase": "Lunes",
+          "options": ["Tuesday", "Monday", "Wednesday", "Sunday"],
+          "correct_option_index": 1
+        },
+        {
+          "id": "ex_12_2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "Hoy es",
+          "sentenceAfter": ", mañana es sábado.",
+          "correctAnswer": "viernes",
+          "wordChoices": ["lunes", "viernes", "domingo", "martes"]
+        },
+        {
+          "id": "ex_12_3",
+          "type": "chat_complete",
+          "prompt": "Complete the chat",
+          "speakerName": "Ana",
+          "speakerMessage": "¿Qué hora es?",
+          "correctResponse": "Son las tres de la tarde.",
+          "responseOptions": ["Son las tres de la tarde.", "Me gusta el chocolate.", "El perro está corriendo."]
+        },
+        {
+          "id": "ex_12_4",
+          "type": "translate",
+          "phrase": "La medianoche",
+          "options": ["Noon", "Midnight", "Morning", "Evening"],
+          "correct_option_index": 1
+        }
+      ]
+    },
+    {
+      "id": "lesson_13",
+      "order": 13,
+      "title": "Body Parts",
+      "exercises": [
+        {
+          "id": "ex_13_1",
+          "type": "translate",
+          "phrase": "La cabeza",
+          "options": ["Hand", "Foot", "Head", "Arm"],
+          "correct_option_index": 2
+        },
+        {
+          "id": "ex_13_2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "Tengo dos",
+          "sentenceAfter": "para ver.",
+          "correctAnswer": "ojos",
+          "wordChoices": ["ojos", "bocas", "narices", "pies"]
+        },
+        {
+          "id": "ex_13_3",
+          "type": "chat_complete",
+          "prompt": "Complete the chat",
+          "speakerName": "Doctor",
+          "speakerMessage": "¿Dónde le duele?",
+          "correctResponse": "Me duele la cabeza.",
+          "responseOptions": ["Me duele la cabeza.", "Quiero comer pizza.", "El cielo está nublado."]
+        },
+        {
+          "id": "ex_13_4",
+          "type": "translate",
+          "phrase": "Las manos",
+          "options": ["Feet", "Hands", "Eyes", "Ears"],
+          "correct_option_index": 1
+        },
+        {
+          "id": "ex_13_5",
+          "type": "read_aloud",
+          "prompt": "Read this out loud:",
+          "text_to_read": "Me duele la cabeza y los ojos",
+          "locale": "es-ES"
+        }
+      ]
+    },
+    {
+      "id": "lesson_14",
+      "order": 14,
+      "title": "Shopping",
+      "exercises": [
+        {
+          "id": "ex_14_1",
+          "type": "translate",
+          "phrase": "¿Cuánto cuesta?",
+          "options": ["What is this?", "How much does it cost?", "Where is it?", "What color is it?"],
+          "correct_option_index": 1
+        },
+        {
+          "id": "ex_14_2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "Este vestido es muy",
+          "sentenceAfter": ".",
+          "correctAnswer": "bonito",
+          "wordChoices": ["bonito", "rápido", "alto", "lejos"]
+        },
+        {
+          "id": "ex_14_3",
+          "type": "chat_complete",
+          "prompt": "Complete the chat",
+          "speakerName": "Vendedora",
+          "speakerMessage": "¿Le puedo ayudar en algo?",
+          "correctResponse": "Sí, busco un regalo para mi madre.",
+          "responseOptions": ["Sí, busco un regalo para mi madre.", "Me levanto a las siete.", "El tren sale a las cinco."]
+        },
+        {
+          "id": "ex_14_4",
+          "type": "translate",
+          "phrase": "Es demasiado caro",
+          "options": ["It is very cheap", "It is too expensive", "It is very nice", "It is too small"],
+          "correct_option_index": 1
+        }
+      ]
+    },
+    {
+      "id": "lesson_15",
+      "order": 15,
+      "title": "Feelings",
+      "exercises": [
+        {
+          "id": "ex_15_1",
+          "type": "translate",
+          "phrase": "Estoy feliz",
+          "options": ["I am sad", "I am angry", "I am happy", "I am tired"],
+          "correct_option_index": 2
+        },
+        {
+          "id": "ex_15_2",
+          "type": "fill_blank",
+          "prompt": "Complete the sentence",
+          "sentenceBefore": "Estoy muy",
+          "sentenceAfter": "porque mañana es mi cumpleaños.",
+          "correctAnswer": "emocionado",
+          "wordChoices": ["triste", "emocionado", "enfermo", "cansado"]
+        },
+        {
+          "id": "ex_15_3",
+          "type": "chat_complete",
+          "prompt": "Complete the chat",
+          "speakerName": "Elena",
+          "speakerMessage": "¿Por qué estás triste?",
+          "correctResponse": "Estoy triste porque perdí mi libro.",
+          "responseOptions": ["Estoy triste porque perdí mi libro.", "Me gusta nadar en el mar.", "El restaurante está cerrado."]
+        },
+        {
+          "id": "ex_15_4",
+          "type": "translate",
+          "phrase": "Tengo miedo",
+          "options": ["I am bored", "I am scared", "I am hungry", "I am cold"],
+          "correct_option_index": 1
+        },
+        {
+          "id": "ex_15_5",
+          "type": "read_aloud",
+          "prompt": "Read this out loud:",
+          "text_to_read": "Estoy muy feliz hoy",
+          "locale": "es-ES"
+        }
+      ]
+    }
+  ]
+}
